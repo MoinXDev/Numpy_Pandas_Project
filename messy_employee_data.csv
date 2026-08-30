@@ -1,0 +1,220 @@
+employee_id,name,age,city,department,salary,join_date,email,rating
+66,David Brown,46,London,,30336,10-12-2019,david.brown@example.com,4.5
+160,David Taylor,21,Mumbai,SALES,101361,13-09-2021,david.taylor@example.com,2.1
+173,Nina Muller,21,New York,,31553,24-09-2015,nina.muller@example.com,
+135,Wei Silva,30,LOS ANGELES,Support,70988,16-03-2018,wei.silva@example.com,3
+60,James Smith,999,N.Y.,Sales,118117,02-10-2019,james.smith@example.com,2.8
+18,Carlos Thomas,55,N.Y.,SALES,5000000,02-04-2019,carlos.thomas@example.com,1.2
+131,David Thomas,25,Berlin,Marketing,106106,22-03-2017,david.thomas@example.com,4.7
+185,David Thomas,,Toronto,Support,79792,11-08-2020,david.thomas@example.com,3.4
+41,Fatima Muller,,London,engineering,91261,,fatima.muller@example.com,1.1
+197,David Roy,twenty-five,Mumbai,Engineering,48528,14-07-2023,david.roy@example.com,2.9
+135,Grace Miller,25,Los Angeles,Finance,92739,25-07-2023,grace.miller@example.com,2.3
+105,Nina Johnson,41,Los Angeles,Support,-40000,09-05-2021,nina.johnson@example.com,4.5
+169,Elena Roy,43,London,engineering,,,elena.roy@example.com,3.9
+65,Emily Miller,38,Berlin,Finance,93242,15-04-2022,emily.miller@example.com,3
+136,Michael Khan,35,Kolkata,Support,,20-08-2019,michael.khan@example.com,3.1
+11,Anna Taylor,-5,,Engineering,N/A,25-02-2022,anna.taylorexample.com,4.8
+168,  Lisa Das  ,38,Toronto,SALES,77088,12-05-2019,lisa.das@example.com,good
+8,Jane Davis,30,  Chicago ,engineering,80432,15-10-2021,jane.davis@example.com,1
+27,  Lisa Wilson  ,31,,engineering,,26-07-2020,lisa.wilson@example.com,1.6
+145,James Thomas,twenty-five,N.Y.,,81712,,james.thomas@example.com,15
+185,Emily Thomas,46,London,engineering,102667,14-04-2017,emily.thomas@example.com,1.7
+80,Carlos Thomas,27,Chicago,Sales,69893,04-02-2022,carlos.thomas@example.com,2.5
+79,James Kim,60,London,Engineering,91797,18-10-2015,james.kim@example.com,3.5
+198,Grace Wilson,51,Mumbai,Marketing,89113,28-01-2024,,4.3
+19,Ahmed Muller,53,Chicago,Sales,40500,20-02-2017,ahmed.muller@example.com,4.8
+82,Priya Davis,43,Berlin,Support,N/A,04-04-2019,priya.davis@example.com,good
+85,Priya Taylor,21,Chicago,Finance,,04-09-2021,priya.taylor@example.com,3.1
+46,Nina Davis,56,  Chicago ,Sales,86148,17-02-2020,,3
+4,Nina Chen,24,New York,HR,40458,13-02-2018,nina.chen@example.com,2.5
+139,Robert Silva,52,New York,Sales,,17-08-2020,robert.silva@example.com,2.3
+109,Sarah Wilson,59,  Chicago ,Marketing,35726,22-06-2021,sarah.wilson@example.com,4
+96,David Anderson,27,New York,SALES,53028,18-07-2017,david.anderson@example.com,4.2
+191,Ahmed Taylor,45,Sydney,,5000000,04-08-2015,ahmed.taylor@example.com,good
+27,Lisa Wilson,31,,engineering,,26-07-2020,lisa.wilson@example.com,1.6
+45,Ahmed Smith,56,N.Y.,engineering,55995,23-10-2016,ahmed.smith@example.com,2.2
+14,William Brown,37,N.Y.,SALES,47342,16-10-2024,william.brown@example.com,1.4
+185,David Thomas,,Toronto,Support,79792,11-08-2020,david.thomas@example.com,3.4
+124,Lisa Chen,56,New York,Marketing,78623,25-08-2020,lisa.chen@example.com,2.3
+91,Jane Thomas,42,Los Angeles,,116079,31/02/2021,jane.thomas@example.com,4.1
+130,Emily Singh,30,Chicago,Support,59552,10-09-2020,emily.singh@example.com,3.2
+78,Michael Miller,34,LOS ANGELES,engineering,103048,26-02-2020,michael.miller@example.com,2.5
+192,David Chen,49,  Chicago ,HR,75652,15-02-2022,david.chen@example.com,15
+164,Fatima Das,42,N.Y.,engineering,71777,05-07-2021,fatima.das@example.com,2
+122,William Thomas,58,new york,engineering,5000000,,william.thomas@example.com,5
+174,Fatima Wilson,999,Los Angeles,,"$55,000",17-10-2018,fatima.wilson@example.com,1.3
+140,Nina Roy,59,new york,Finance,96494,16-09-2023,nina.roy@example.com,2.5
+42,Fatima Miller,31,New York,Finance,57742,11-06-2022,fatima.miller@example.com,4.3
+58,Robert Garcia,twenty-five,Kolkata,Marketing,48643,06-01-2016,robert.garcia@example.com,4.7
+49,William Wilson,42,  Chicago ,Finance,108139,01-09-2019,william.wilson@example.com,2.6
+50,Grace Taylor,51,Sydney,Sales,-40000,23-07-2018,grace.taylor@example.com,3.2
+200,Lisa Das,49,Tokyo,SALES,44838,09-02-2024,lisa.das@example.com,4.3
+109,  Sarah Wilson  ,59,  Chicago ,Marketing,35726,22-06-2021,sarah.wilson@example.com,4
+196,Nina Khan,57,Los Angeles,Support,90012,27-03-2024,nina.khan@example.com,3.4
+141,Emily Garcia,60,New York,SALES,115929,08-10-2024,emily.garcia@example.com,3.5
+179,Priya Johnson,999,Kolkata,Engineering,110460,25-07-2024,priya.johnson@example.com,2.8
+156,Grace Singh,54,Chicago,Marketing,98202,22-02-2022,grace.singh@example.com,good
+112,Michael Wilson,52,Chicago,engineering,-40000,12-08-2018,michael.wilson@example.com,2.5
+52,Sarah Moore,50,Mumbai,,43176,08-05-2018,sarah.moore@example.com,1.5
+93,Sarah Miller,45,Los Angeles,Marketing,34018,17-12-2016,sarah.miller@example.com,2.5
+119,Carlos Johnson,22,  Chicago ,HR,71365,13-09-2019,carlos.johnson@example.com,4
+170,Anna Miller,34,Toronto,HR,115800,25-05-2020,anna.miller@example.com,3
+15,Fatima Chen,49,LOS ANGELES,Sales,114696,13-01-2016,fatima.chen@example.com,good
+5,Robert Anderson,24,Tokyo,Marketing,62087,13-08-2017,robert.anderson@example.com,1.9
+76,David Davis,22,Mumbai,SALES,,05-12-2020,david.davis@example.com,1.7
+188,Robert Lopez,24,LOS ANGELES,engineering,48242,09-04-2019,robert.lopez@example.com,1.3
+140,Nina Roy,59,new york,Finance,96494,16-09-2023,nina.roy@example.com,2.5
+111,Tom Garcia,32,  Chicago ,Marketing,36839,18-06-2022,tom.garcia@example.com,1.5
+120,Robert Thomas,23,LOS ANGELES,Support,78237,24-07-2021,robert.thomas@example.com,1.7
+70,Grace Khan,60,new york,SALES,34705,08-02-2024,grace.khan@example.com,4
+2,John Das,54,Toronto,HR,66463,23-03-2015,john.das@example.com,4.1
+168,Lisa Das,38,Toronto,SALES,77088,12-05-2019,lisa.das@example.com,good
+67,Carlos Das,41,Berlin,,72176,08-12-2018,carlos.das@example.com,1.2
+29,Robert Khan,24,  Chicago ,Finance,96768,27-11-2021,robert.khan@example.com,4.9
+100,Lisa Davis,32,Chicago,Marketing,115918,25-03-2016,lisa.davis@example.com,3.3
+10,Anna Singh,29,London,Marketing,99514,11-10-2015,anna.singhexample.com,4.9
+62,Elena Thomas,45,LOS ANGELES,,,09-06-2016,elena.thomas@example.com,3.1
+28,Emily Khan,50,Kolkata,HR,90332,27-05-2020,emily.khan@example.com,
+149,Sarah Garcia,31,,Sales,82034,24-03-2022,sarah.garcia@example.com,1
+114,Elena Lopez,25,New York,Finance,49597,20-12-2023,elena.lopezexample.com,2.2
+183,Anna Garcia,25,new york,,61816,06-09-2024,anna.garcia@example.com,2.1
+103,Jane Lopez,56,N.Y.,HR,92341,02-03-2023,jane.lopez@example.com,4.9
+30,Sarah Kim,36,New York,Engineering,75309,20-07-2020,sarah.kimexample.com,1.8
+40,Wei Muller,,London,Finance,84921,24-12-2023,wei.muller@example.com,1.9
+195,Michael Kim,999,LOS ANGELES,,72727,04-08-2018,michael.kim@example.com,3.6
+51,Priya Garcia,55,London,Support,65509,31/02/2021,priya.garcia@example.com,3.1
+152,Wei Garcia,25,Toronto,Engineering,48430,,wei.garcia@example.com,2.1
+22,Robert Singh,42,,Engineering,78434,15-03-2019,robert.singh@example.com,4.9
+94,William Kim,23,Chicago,Marketing,36522,15-05-2016,william.kim@example.com,2.1
+86,Emily Lopez,59,New York,,114323,16-01-2015,emily.lopez@example.com,good
+48,Ahmed Anderson,35,LOS ANGELES,Engineering,89087,19-08-2018,ahmed.anderson@example.com,
+11,Anna Taylor,-5,,Engineering,N/A,25-02-2022,anna.taylorexample.com,4.8
+165,Lisa Thomas,29,  Chicago ,SALES,103713,18-07-2021,lisa.thomas@example.com,2.3
+47,Fatima Chen,49,new york,Marketing,98386,26-10-2019,fatima.chen@example.com,4.3
+99,William Taylor,30,Los Angeles,,99547,25-04-2023,william.taylor@example.com,4.3
+12,Sarah Anderson,58,Toronto,HR,56365,22-07-2019,sarah.anderson@example.com,1.5
+187,William Khan,45,London,Engineering,56188,06-09-2024,william.khan@example.com,2.8
+154,Anna Davis,38,London,HR,47507,15-03-2022,anna.davis@example.com,3.2
+39,Michael Garcia,54,Sydney,engineering,N/A,25-07-2021,michael.garcia@example.com,4.1
+143,Elena Johnson,53,Kolkata,,116799,13-09-2022,elena.johnson@example.com,2.4
+144,Priya Anderson,32,Kolkata,Finance,59473,23-05-2019,priya.anderson@example.com,2.4
+89,Carlos Khan,26,London,engineering,63408,22-03-2020,carlos.khan@@example.com,1.4
+26,David Johnson,22,,Support,62706,25-06-2016,david.johnson@example.com,4
+133,Anna Muller,45,Mumbai,SALES,N/A,15-03-2015,anna.muller@example.com,1.6
+142,Nina Khan,35,New York,Engineering,87807,05-07-2020,nina.khan@example.com,3.4
+123,James Johnson,-5,N.Y.,engineering,119051,05-01-2017,james.johnson@example.com,1.5
+57,Elena Thomas,,Mumbai,Finance,89510,08-11-2016,elena.thomas@example.com,3.6
+21,Wei Miller,39,Sydney,Support,39508,20-08-2015,wei.miller@example.com,15
+167,Grace Moore,41,Mumbai,Sales,54906,25-12-2016,grace.moore@example.com,1.8
+3,Emily Brown,42,LOS ANGELES,Support,35695,04-09-2022,emily.brown@example.com,4.3
+59,Carlos Davis,39,new york,engineering,95597,15-08-2023,,2.3
+108,David Miller,-5,LOS ANGELES,Engineering,100748,22-01-2023,david.miller@example.com,2.5
+121,Elena Chen,53,Mumbai,Engineering,40345,27-10-2021,elena.chen@example.com,good
+81,Grace Garcia,29,,engineering,94139,,grace.garcia@example.com,4.8
+13,Lisa Brown,57,Berlin,HR,30942,21-12-2016,lisa.brown@@example.com,
+6,William Johnson,22,  Chicago ,Support,38675,23-10-2018,william.johnson@example.com,4.7
+7,Carlos Miller,35,new york,,106622,13-10-2021,carlos.miller@example.com,3
+98,John Roy,59,Sydney,Support,N/A,14-04-2016,john.roy@example.com,2.2
+88,Anna Lopez,47,Los Angeles,Engineering,115316,28-12-2023,anna.lopez@example.com,2.4
+115,Jane Taylor,59,Sydney,Engineering,-40000,,jane.taylor@example.com,1.6
+195,Michael Kim,999,LOS ANGELES,,72727,04-08-2018,michael.kim@example.com,3.6
+159,David Garcia,44,Sydney,engineering,119486,21-03-2023,david.garciaexample.com,2.6
+63,John Das,23,Kolkata,,95338,07-01-2022,john.das@example.com,4.5
+134,William Chen,28,  Chicago ,Support,43917,31/02/2021,william.chen@example.com,1.2
+129,Michael Lopez,53,London,Marketing,102260,25-03-2024,michael.lopez@example.com,1.2
+178,Wei Brown,56,Kolkata,engineering,100852,25-07-2020,wei.brown@example.com,1.3
+74,Fatima Anderson,39,Kolkata,engineering,43979,19-07-2018,fatima.anderson@example.com,1.1
+166,Michael Lopez,25,Berlin,HR,,20-11-2021,michael.lopez@example.com,4
+87,Carlos Brown,40,Tokyo,Marketing,N/A,21-10-2019,carlos.brown@example.com,3.4
+73,James Lopez,20,,SALES,118815,03-03-2023,james.lopez@example.com,3.6
+161,Emily Johnson,46,Tokyo,Sales,38819,02-10-2016,emily.johnson@example.com,2
+155,Elena Das,33,  Chicago ,HR,108094,15-09-2016,elena.das@example.com,1.4
+127,Anna Thomas,60,Chicago,Support,45907,08-03-2018,,2.5
+55,Lisa Davis,46,Tokyo,HR,79856,10-08-2022,lisa.davis@example.com,3.5
+190,Sarah Silva,,N.Y.,engineering,73463,01-02-2021,sarah.silva@example.com,3.2
+56,Nina Davis,33,N.Y.,HR,40641,06-04-2017,nina.davis@example.com,3.8
+102,Carlos Lopez,,London,Finance,N/A,20-10-2016,carlos.lopez@example.com,4.2
+181,David Khan,60,Chicago,engineering,43965,10-01-2016,david.khan@example.com,good
+17,Grace Smith,35,Chicago,engineering,58016,06-01-2021,grace.smith@example.com,4.1
+92,Ahmed Taylor,55,  Chicago ,,,06-01-2019,ahmed.taylor@example.com,2.4
+118,Ahmed Roy,twenty-five,London,,114252,15-11-2017,ahmed.roy@example.com,1.5
+150,Ahmed Silva,999,London,Finance,114058,16-09-2023,ahmed.silva@example.com,2.1
+1,Emily Smith,35,Kolkata,Marketing,118696,19-02-2023,,3
+84,Lisa Roy,58,New York,Finance,48964,09-09-2017,lisa.royexample.com,1.5
+125,James Taylor,21,new york,Marketing,80723,09-02-2023,james.taylor@example.com,3.4
+117,Grace Smith,50,New York,engineering,63246,26-06-2015,grace.smith@example.com,1.4
+95,Tom Davis,27,Mumbai,SALES,70425,13-04-2015,,4.8
+180,Lisa Chen,44,Toronto,Marketing,116595,25-02-2021,lisa.chen@example.com,1.3
+171,Sarah Chen,54,Sydney,Marketing,101058,02-09-2015,sarah.chen@@example.com,1.2
+104,Michael Singh,22,Kolkata,SALES,98690,06-10-2023,michael.singh@example.com,4.1
+24,William Moore,36,Berlin,SALES,36658,14-11-2016,,1.5
+20,Ahmed Taylor,22,Tokyo,Engineering,106503,11-09-2024,ahmed.taylor@example.com,2
+56,Nina Davis,33,N.Y.,HR,40641,06-04-2017,nina.davis@example.com,3.8
+97,Michael Khan,22,Toronto,Sales,40205,14-10-2020,michael.khan@example.com,1.5
+107,William Miller,53,Los Angeles,engineering,32389,06-05-2020,william.miller@example.com,1.8
+172,John Garcia,twenty-five,N.Y.,HR,N/A,07-01-2017,john.garcia@example.com,3.7
+148,Elena Muller,38,London,Finance,41725,18-04-2024,elena.muller@example.com,
+37,Carlos Silva,52,Toronto,,50861,09-08-2022,carlos.silva@example.com,4.1
+126,Elena Moore,twenty-five,LOS ANGELES,Engineering,88341,28-11-2016,elena.moore@example.com,3.2
+101,Ahmed Silva,60,London,Marketing,91462,10-11-2022,ahmed.silva@example.com,1.3
+163,William Taylor,29,N.Y.,,69387,18-01-2019,william.taylor@example.com,3.5
+176,John Wilson,999,LOS ANGELES,engineering,73420,17-02-2024,john.wilson@example.com,3.8
+38,Elena Taylor,24,new york,Finance,74020,unknown,elena.taylor@example.com,3.8
+189,  Nina Muller  ,54,Berlin,engineering,77124,21-10-2023,nina.mullerexample.com,3.7
+34,Sarah Brown,60,Tokyo,Support,-40000,10-11-2018,sarah.brown@example.com,
+33,Ahmed Thomas,20,Mumbai,Finance,106019,11-11-2024,ahmed.thomas@example.com,2.9
+71,Fatima Davis,26,Sydney,Marketing,33794,26-06-2015,fatima.davis@example.com,2
+184,David Brown,37,Toronto,Finance,40082,08-05-2020,david.brown@example.com,2.8
+106,William Brown,29,,Support,115990,20-03-2021,william.brown@@example.com,3.6
+35,Lisa Muller,24,Sydney,engineering,105454,23-12-2018,lisa.muller@example.com,3.8
+25,James Wilson,55,new york,engineering,44663,05-12-2016,james.wilson@example.com,1.6
+132,Jane Smith,999,N.Y.,Finance,104991,,jane.smith@example.com,3.6
+69,Carlos Smith,46,LOS ANGELES,Marketing,N/A,20-06-2019,carlos.smith@example.com,4.4
+147,Tom Taylor,23,Los Angeles,engineering,91918,unknown,tom.taylor@example.com,1.6
+175,Wei Lopez,34,Mumbai,Engineering,115182,13-02-2015,wei.lopez@example.com,15
+75,Wei Anderson,,LOS ANGELES,Sales,95107,20-04-2019,wei.anderson@example.com,2
+83,Robert Silva,23,  Chicago ,Support,46505,03-04-2024,robert.silva@example.com,4.3
+44,Emily Kim,49,new york,Finance,51992,24-10-2024,emily.kim@example.com,2.2
+138,Tom Lopez,37,LOS ANGELES,Engineering,"$55,000",12-07-2016,tom.lopez@example.com,4
+153,William Thomas,56,New York,Finance,60972,04-11-2015,william.thomas@example.com,4.7
+72,Fatima Kim,31,Chicago,Marketing,N/A,22-10-2021,fatima.kim@example.com,2.8
+137,Emily Garcia,twenty-five,Mumbai,Support,77964,02-07-2015,emily.garcia@example.com,1.3
+194,Wei Wilson,47,Toronto,Sales,55863,14-10-2022,wei.wilson@example.com,4
+146,Carlos Anderson,33,Kolkata,,103664,04-03-2019,carlos.anderson@example.com,3.7
+16,Robert Moore,28,Toronto,Marketing,62742,26-08-2016,robert.moore@example.com,15
+186,Anna Roy,32,Sydney,Support,5000000,10-06-2021,anna.roy@example.com,4.1
+53,Jane Johnson,28,N.Y.,SALES,-40000,10-10-2015,jane.johnson@example.com,1.2
+36,Emily Garcia,53,Sydney,Sales,45906,26-03-2022,emily.garcia@example.com,2.3
+158,James Smith,57,Los Angeles,Sales,38357,03-01-2023,james.smith@example.com,1.7
+43,James Brown,54,New York,Support,38993,08-01-2015,,1.5
+110,Carlos Taylor,39,  Chicago ,SALES,55430,19-11-2020,carlos.taylor@example.com,2.5
+162,Jane Khan,54,Kolkata,Sales,"$55,000",27-04-2019,jane.khan@example.com,4.1
+157,Tom Lopez,49,Chicago,,103912,15-09-2015,tom.lopez@example.com,
+182,Michael Wilson,55,Berlin,,33442,18-06-2016,michael.wilson@example.com,2.5
+113,Wei Brown,21,London,Engineering,115191,,wei.brown@example.com,4.3
+177,Ahmed Muller,24,N.Y.,Finance,103860,28-03-2015,ahmed.muller@example.com,4
+151,Emily Roy,49,N.Y.,Finance,31846,19-05-2020,emily.roy@example.com,3.6
+189,Nina Muller,54,Berlin,engineering,77124,21-10-2023,nina.mullerexample.com,3.7
+54,Elena Davis,45,Sydney,Engineering,119974,05-03-2015,elena.davis@example.com,good
+61,James Wilson,47,N.Y.,SALES,91605,11-07-2020,james.wilsonexample.com,2.6
+199,Grace Singh,46,N.Y.,SALES,88176,03-03-2022,grace.singh@example.com,1.1
+31,Jane Garcia,,,,117900,14-06-2018,jane.garcia@example.com,2.3
+113,Wei Brown,21,London,Engineering,115191,,wei.brown@example.com,4.3
+23,Tom Smith,55,Mumbai,Engineering,47601,04-02-2019,tom.smith@example.com,1.8
+90,Emily Chen,55,New York,,117819,12-07-2016,emily.chen@example.com,4.7
+68,Elena Khan,29,Sydney,Sales,"$55,000",31/02/2021,elena.khan@example.com,good
+116,Fatima Smith,35,Tokyo,engineering,117584,12-09-2016,fatima.smith@example.com,5
+9,Emily Das,41,Los Angeles,Finance,89470,24-12-2015,emily.das@example.com,4.7
+77,David Das,43,Berlin,,51567,26-08-2019,david.das@example.com,2.9
+64,Elena Davis,,N.Y.,HR,70730,18-01-2023,elena.davis@example.com,1.5
+193,Jane Davis,,London,Engineering,51542,06-09-2018,jane.davis@example.com,2.8
+173,Nina Muller,21,New York,,31553,24-09-2015,nina.muller@example.com,
+18,Carlos Thomas,55,N.Y.,SALES,5000000,02-04-2019,carlos.thomas@example.com,1.2
+197,David Roy,twenty-five,Mumbai,Engineering,48528,14-07-2023,david.roy@example.com,2.9
+136,Michael Khan,35,Kolkata,Support,,20-08-2019,michael.khan@example.com,3.1
+185,Emily Thomas,46,London,engineering,102667,14-04-2017,emily.thomas@example.com,1.7
+109,Sarah Wilson,59,  Chicago ,Marketing,35726,22-06-2021,sarah.wilson@example.com,4
+140,Nina Roy,59,new york,Finance,96494,16-09-2023,nina.roy@example.com,2.5
+173,Nina Muller,21,New York,,31553,24-09-2015,nina.muller@example.com,
+18,Carlos Thomas,55,N.Y.,SALES,5000000,02-04-2019,carlos.thomas@example.com,1.2
